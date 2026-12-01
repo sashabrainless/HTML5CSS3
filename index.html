@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 та CSS3</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/turtle.ico">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Тестування функцій HTML5 та CSS3</h1>
+    </header>
+
+    <main class="container">
+        <section class="block">
+            <h2>Шрифти та оформлення тексту</h2>
+            <p class="font-link">Заголовок / акцент через &lt;link&gt; (Rubik)</p>
+            <p class="font-import">Текст через @import (Lobster / курсив)</p>
+            <p class="font-local">Текст через @font-face (<code>fonts/MyFont.woff2</code>) з <span class="text-shadow-demo">тінню тексту</span> та <span class="text-decor-demo">підкресленням</span>.</p>
+        </section>
+        <section class="block">
+            <h2>Тіні, градієнти, кутики та зміщення</h2>
+            <div class="box-demo box-gradient">
+                Градієнт, кутики та тінь (наведіть або натисніть)
+            </div>
+            <div class="box-demo box-move">
+                Зміщення та зміна стану при :hover і :active
+            </div>
+        </section>
+        <section class="block">
+            <h2>Растрове та векторне SVG зображення</h2>
+            <div class="media-item">
+                <p>Растрове зображення (&lt;img&gt;):</p>
+                <img src="images/turtle.png" alt="Растрове зображення" class="raster-img">
+            </div>
+            <div class="media-item">
+                <p>Векторне зображення (&lt;svg&gt;):</p>
+                <svg class="vector-img" width="220" height="120" viewBox="0 0 220 120" role="img" aria-label="SVG коло та квадрат">
+                    <rect x="5" y="5" width="210" height="110" fill="#f0f0f0" stroke="#000000" stroke-width="2" />
+                    <circle class="svg-c" cx="70" cy="60" r="26" fill="red" />
+                    <rect class="svg-r" x="125" y="36" width="48" height="48" fill="blue" />
+                </svg>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

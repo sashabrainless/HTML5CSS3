@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@font-face {
+    font-family: 'MyLocalFont';
+    src: url('fonts/MyFont.woff2') format('woff2'),
+         url('fonts/MyFont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 15px;
+    background-color: yellow;
+    color: black;
+    font-family: 'MyLocalFont', Arial, sans-serif;
+}
+.page-header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+.page-header h1 {
+    margin: 0;
+    color: red;
+    font-family: 'Rubik', Arial, sans-serif;
+    font-size: 28px;
+}
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+.block {
+    background-color: white;
+    border: 2px solid black;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.block h2 {
+    margin: 0 0 12px 0;
+    font-size: 18px;
+    font-family: 'Rubik', Arial, sans-serif;
+}
+.font-link {
+    font-family: 'Rubik', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: blue;
+    margin: 8px 0;
+}
+.font-import {
+    font-family: 'Lobster', cursive;
+    font-size: 20px;
+    color: green;
+    margin: 8px 0;
+}
+.font-local {
+    font-size: 16px;
+    margin: 8px 0;
+}
+.text-shadow-demo {
+    text-shadow: 2px 2px 3px gray;
+    font-weight: bold;
+}
+.text-decor-demo {
+    text-decoration: underline wavy red;
+}
+.box-demo {
+    display: inline-block;
+    width: 260px;
+    max-width: 100%;
+    padding: 14px;
+    margin: 10px;
+    border: 2px solid black;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.box-gradient {
+    background: linear-gradient(to right, cyan, lime);
+    border-radius: 15px 4px 15px 4px;
+    box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.3);
+}
+.box-gradient:hover {
+    background: linear-gradient(to right, orange, yellow);
+    box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.45);
+}
+.box-gradient:active {
+    transform: scale(0.96);
+}
+.box-move {
+    background-color: #eeeeee;
+    border-radius: 8px;
+    box-shadow: 3px 3px 0 black;
+}
+.box-move:hover {
+    transform: translate(6px, -4px);
+    background-color: #d0e8ff;
+    box-shadow: 7px 7px 0 black;
+}
+.box-move:active {
+    transform: translate(2px, 2px);
+    background-color: pink;
+}
+.media-item {
+    margin: 15px 0;
+}
+.media-item p {
+    margin: 0 0 8px 0;
+    font-weight: bold;
+}
+.raster-img {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    border: 2px solid black;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+.raster-img:hover {
+    transform: scale(1.06);
+    border-color: red;
+}
+.raster-img:active {
+    transform: scale(0.95);
+}
+.vector-img {
+    max-width: 100%;
+    height: auto;
+}
+.svg-c,
+.svg-r {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: 0.2s;
+}
+.vector-img:hover .svg-c {
+    transform: translateX(10px);
+    fill: orange;
+}
+.vector-img:hover .svg-r {
+    transform: rotate(15deg) scale(1.1);
+    fill: green;
+}
+.vector-img:active .svg-c,
+.vector-img:active .svg-r {
+    transform: scale(0.88);
+}
+.note-box {
+    margin: 0;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px dashed black;
+}
